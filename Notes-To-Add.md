@@ -19,7 +19,6 @@ https://msdn.microsoft.com/en-us/magazine/mt763237.aspx
 https://stackoverflow.com/questions/4358870/convert-wstring-to-string-encoded-in-utf-8/4360247#4360247
 https://stackoverflow.com/questions/46285665/combine-debug-with-release-for-c-lib-in-visual-studio
 https://stackoverflow.com/questions/43526647/decltype-of-function-parameter
-https://gist.github.com/karenyyng/f19ff75c60f18b4b8149
 
 file(GLOB_RECURSE MY_FILES "folder/*.ext")
 set(CMAKE_CXX_FLAGS_RELEASE "${CMAKE_CXX_FLAGS_RELEASE} /Zi /Od /Ob0")
