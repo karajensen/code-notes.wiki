@@ -1,4 +1,4 @@
-
+```
 http://doc.qt.io/qt-5/qstring.html#QStringLiteral
 http://doc.qt.io/qt-5/qstring.html#fromWCharArray (and fromStdWString)
 http://doc.qt.io/archives/qt-4.8/quuid.html
@@ -21,6 +21,7 @@ https://msdn.microsoft.com/en-us/magazine/mt763237.aspx
 https://stackoverflow.com/questions/4358870/convert-wstring-to-string-encoded-in-utf-8/4360247#4360247
 https://stackoverflow.com/questions/46285665/combine-debug-with-release-for-c-lib-in-visual-studio
 https://stackoverflow.com/questions/43526647/decltype-of-function-parameter
+https://gist.github.com/karenyyng/f19ff75c60f18b4b8149
 
 file(GLOB_RECURSE MY_FILES "folder/*.ext")
 set(CMAKE_CXX_FLAGS_RELEASE "${CMAKE_CXX_FLAGS_RELEASE} /Zi /Od /Ob0")
@@ -31,13 +32,6 @@ QObject::tr("txt")
 QObject::tr("%1%2").arg(x).arg(y)
 QUuid::createUuid()
 property Item content: Column {}
-
-QObject::connect(sender, &Sender::mySignal, [](){});
-auto connection = std::make_shared<QMetaObject::Connection>();
-*connection = QObject::connect(sender, &Sender::mySignal, [this, connection]()
-{
-    QObject::disconnect(*connection);
-});
 
 auto length = GetShortPathNameW(longWPath.c_str(), NULL, 0);
 wchar_t* buffer = new wchar_t[length];
@@ -56,4 +50,4 @@ struct argType<R(A1, A2)>
 };
 std::argType<decltype(myFn)>::type  obj;
 
-
+```
