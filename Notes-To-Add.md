@@ -1,6 +1,4 @@
 ```
-http://doc.qt.io/qt-5/qstring.html#QStringLiteral
-http://doc.qt.io/qt-5/qstring.html#fromWCharArray (and fromStdWString)
 http://doc.qt.io/archives/qt-4.8/quuid.html
 https://stackoverflow.com/questions/784929/what-is-the-not-not-operator-in-javascript
 https://cmake.org/cmake/help/v3.3/command/function.html
