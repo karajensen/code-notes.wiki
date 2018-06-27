@@ -20,10 +20,6 @@ https://stackoverflow.com/questions/4358870/convert-wstring-to-string-encoded-in
 https://stackoverflow.com/questions/46285665/combine-debug-with-release-for-c-lib-in-visual-studio
 https://stackoverflow.com/questions/43526647/decltype-of-function-parameter
 
-file(GLOB_RECURSE MY_FILES "folder/*.ext")
-set(CMAKE_CXX_FLAGS_RELEASE "${CMAKE_CXX_FLAGS_RELEASE} /Zi /Od /Ob0")
-set(CMAKE_EXE_LINKER_FLAGS_RELEASE "${CMAKE_EXE_LINKER_FLAGS_RELEASE} /DEBUG /OPT:REF /OPT:ICF")    
-
 qsTr("txt")
 QObject::tr("txt")
 QObject::tr("%1%2").arg(x).arg(y)
