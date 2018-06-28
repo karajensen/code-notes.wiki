@@ -1,6 +1,5 @@
 ```
 http://doc.qt.io/archives/qt-4.8/quuid.html
-https://stackoverflow.com/questions/784929/what-is-the-not-not-operator-in-javascript
 https://cmake.org/cmake/help/v3.3/command/function.html
 https://stackoverflow.com/questions/32645217/visual-studio-as-an-editor-for-cmake-friendly-project
 https://stackoverflow.com/questions/39027269/cmake-convert-relative-path-to-absolute-path-with-build-directory-as-current-d
