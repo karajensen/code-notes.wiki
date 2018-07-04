@@ -9,7 +9,6 @@ https://stackoverflow.com/questions/14500616/windows-command-prompt-log-to-a-fil
 https://stackoverflow.com/questions/607670/windows-shell-command-to-get-the-full-path-to-current-directory
 https://stackoverflow.com/questions/16259574/c11-range-based-for-loops-evaluate-once-or-multiple-times
 https://stackoverflow.com/questions/9682593/how-to-use-ifdef-with-an-or-condition
-https://www.codeproject.com/Tips/479880/GetLastError-as-std-string
 https://stackoverflow.com/questions/307503/whats-a-concise-way-to-check-that-environment-variables-are-set-in-a-unix-shell
 http://www.cplusplus.com/forum/general/63208/
 https://stackoverflow.com/questions/2067988/recursive-lambda-functions-in-c11
@@ -24,13 +23,6 @@ QObject::tr("txt")
 QObject::tr("%1%2").arg(x).arg(y)
 QUuid::createUuid()
 property Item content: Column {}
-
-auto length = GetShortPathNameW(longWPath.c_str(), NULL, 0);
-wchar_t* buffer = new wchar_t[length];
-length = GetShortPathNameW(longWPath.c_str(), buffer, length); 
-if(length == 0){ /*show error*/ }
-std::wstring result(buffer);
-delete [] buffer;
 
 For two arguments:
 template <typename>
