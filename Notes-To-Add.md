@@ -22,7 +22,6 @@ qsTr("txt")
 QObject::tr("txt")
 QObject::tr("%1%2").arg(x).arg(y)
 QUuid::createUuid()
-property Item content: Column {}
 
 For two arguments:
 template <typename>
