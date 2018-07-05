@@ -11,19 +11,12 @@ https://stackoverflow.com/questions/9682593/how-to-use-ifdef-with-an-or-conditio
 https://stackoverflow.com/questions/307503/whats-a-concise-way-to-check-that-environment-variables-are-set-in-a-unix-shell
 http://www.cplusplus.com/forum/general/63208/
 https://stackoverflow.com/questions/2067988/recursive-lambda-functions-in-c11
-https://visualstudio.uservoice.com/forums/121579-visual-studio-ide/suggestions/4168312-add-debug-visualizer-for-strings-in-utf-8-encoding
 https://msdn.microsoft.com/en-us/magazine/mt763237.aspx
 https://stackoverflow.com/questions/4358870/convert-wstring-to-string-encoded-in-utf-8/4360247#4360247
 https://stackoverflow.com/questions/46285665/combine-debug-with-release-for-c-lib-in-visual-studio
 https://stackoverflow.com/questions/43526647/decltype-of-function-parameter
 https://doc.qt.io/qt-5/threads-qobject.html#signals-and-slots-across-threads
 https://stackoverflow.com/questions/46111872/qicon-with-svg-appears-black
-
-std::for_each( A.rbegin(), A.rend(), [](int i) { /*code*/ } );
-
-View Hidden Files on Mac:
-defaults write com.apple.finder AppleShowAllFiles -bool true
-killall Finder
 
 Supported containers in QML
 Certain C++ sequence types are supported transparently in QML as JavaScript Array types.In particular, QML currently supports:
