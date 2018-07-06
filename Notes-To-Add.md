@@ -23,25 +23,6 @@ http://doc.qt.io/qt-5/threads-qobject.html
 http://doc.qt.io/qt-5/threads-reentrancy.html
 https://doc.qt.io/qt-5/threads-technologies.html
 
-Invoking a method from a QObject*
-auto metaObject = myObj->metaObject();
-auto methodIndex = metaObject->indexOfMethod("myFn(QVariant,bool)");
-if (methodIndex != -1)
-{
-    QMetaMethod method = metaObject->method(methodIndex);
-    if(method.isValid())
-    {
-        QVariant variant;
-        if (method.invoke(myObj, 
-            Q_RETURN_ARG(QVariant, variant), 
-            Q_ARG(QVariant, QVariant::fromValue(true)), 
-            Q_ARG(bool, false)))
-        {
-            return variant.value<bool>();
-        }
-    }
-}
-
 qsTr("txt")
 QObject::tr("txt")
 QObject::tr("%1%2").arg(x).arg(y)
