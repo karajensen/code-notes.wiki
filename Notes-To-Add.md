@@ -15,9 +15,9 @@ https://msdn.microsoft.com/en-us/magazine/mt763237.aspx
 https://stackoverflow.com/questions/4358870/convert-wstring-to-string-encoded-in-utf-8/4360247#4360247
 https://stackoverflow.com/questions/46285665/combine-debug-with-release-for-c-lib-in-visual-studio
 https://stackoverflow.com/questions/43526647/decltype-of-function-parameter
-https://doc.qt.io/qt-5/threads-qobject.html#signals-and-slots-across-threads
 https://stackoverflow.com/questions/46111872/qicon-with-svg-appears-black
 
+https://doc.qt.io/qt-5/threads-qobject.html#signals-and-slots-across-threads
 http://doc.qt.io/qt-5/thread-basics.html
 http://doc.qt.io/qt-5/threads-qobject.html
 http://doc.qt.io/qt-5/threads-reentrancy.html
