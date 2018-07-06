@@ -18,6 +18,11 @@ https://stackoverflow.com/questions/43526647/decltype-of-function-parameter
 https://doc.qt.io/qt-5/threads-qobject.html#signals-and-slots-across-threads
 https://stackoverflow.com/questions/46111872/qicon-with-svg-appears-black
 
+http://doc.qt.io/qt-5/thread-basics.html
+http://doc.qt.io/qt-5/threads-qobject.html
+http://doc.qt.io/qt-5/threads-reentrancy.html
+https://doc.qt.io/qt-5/threads-technologies.html
+
 Supported containers in QML
 Certain C++ sequence types are supported transparently in QML as JavaScript Array types.In particular, QML currently supports:
 QList<int>
