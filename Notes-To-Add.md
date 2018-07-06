@@ -23,25 +23,6 @@ http://doc.qt.io/qt-5/threads-qobject.html
 http://doc.qt.io/qt-5/threads-reentrancy.html
 https://doc.qt.io/qt-5/threads-technologies.html
 
-Supported containers in QML
-Certain C++ sequence types are supported transparently in QML as JavaScript Array types.In particular, QML currently supports:
-QList<int>
-QList<qreal>
-QList<bool>
-QList<QString> and QStringList
-QVector<QString>
-std::vector<QString>
-QList<QUrl>
-QVector<QUrl>
-std::vector<QUrl>
-QVector<int>
-QVector<qreal>
-QVector<bool>
-std::vector<int>
-std::vector<qreal>
-std::vector<bool>
-Other basic types need QList<QVariant>, custom types need QList<QObject*>
-
 Invoking a method from a QObject*
 auto metaObject = myObj->metaObject();
 auto methodIndex = metaObject->indexOfMethod("myFn(QVariant,bool)");
