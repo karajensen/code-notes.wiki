@@ -6,6 +6,8 @@ https://stackoverflow.com/questions/2067988/recursive-lambda-functions-in-c11
 https://msdn.microsoft.com/en-us/magazine/mt763237.aspx
 https://stackoverflow.com/questions/43526647/decltype-of-function-parameter
 
+https://woboq.com/blog/how-qt-signals-slots-work.html
+https://woboq.com/blog/how-qt-signals-slots-work-part2-qt5.html
 https://doc.qt.io/qt-5/threads-qobject.html#signals-and-slots-across-threads
 http://doc.qt.io/qt-5/thread-basics.html
 http://doc.qt.io/qt-5/threads-qobject.html
