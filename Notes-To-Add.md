@@ -1,28 +1,11 @@
 ```
-https://cmake.org/cmake/help/v3.3/command/function.html
-https://git-scm.com/book/en/v2/Git-Branching-Rebasing
-https://stackoverflow.com/questions/307503/whats-a-concise-way-to-check-that-environment-variables-are-set-in-a-unix-shell
-https://stackoverflow.com/questions/2067988/recursive-lambda-functions-in-c11
-https://msdn.microsoft.com/en-us/magazine/mt763237.aspx
-https://stackoverflow.com/questions/43526647/decltype-of-function-parameter
 
+https://woboq.com/blog/how-qt-signals-slots-work-part3-queuedconnection.html
 https://doc.qt.io/qt-5/threads-qobject.html#signals-and-slots-across-threads
 http://doc.qt.io/qt-5/thread-basics.html
 http://doc.qt.io/qt-5/threads-qobject.html
 http://doc.qt.io/qt-5/threads-reentrancy.html
 https://doc.qt.io/qt-5/threads-technologies.html
-
-For two arguments:
-template <typename>
-struct argType;
-template <typename R, typename A1, typename A2>
-struct argType<R(A1, A2)>
-{
-	using type = A2;
-};
-std::argType<decltype(myFn)>::type  obj;
-
-=====================================================================
 
 http://doc.qt.io/archives/qt-4.8/quuid.html
 http://doc.qt.io/qt-5/qhelpindexmodel.html
