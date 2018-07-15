@@ -24,6 +24,22 @@ struct argType<R(A1, A2)>
 };
 std::argType<decltype(myFn)>::type  obj;
 
+https://stackoverflow.com/questions/45652525/qml-filling-menu-with-model-items
+https://stackoverflow.com/questions/9264750/qt-signals-and-slots-object-disconnect
+http://doc.qt.io/qt-5/signalsandslots.html#signals-and-slots-with-default-arguments
+https://stackoverflow.com/questions/32124715/is-it-possible-to-disconnect-all-of-a-qobjects-connections-without-deleting-it (Metaobject::Connection requires disconnect)
+https://stackoverflow.com/questions/1246933/order-of-slots-called-on-qobject
+http://doc.qt.io/qt-5/qtglobal.html#qOverload
+
+QT_FORWARD_DECLARE_CLASS(QQuickItem)
+
+    // Cannot use qOverload for Windows: https://bugreports.qt.io/browse/QTBUG-61667
+    void(MyClass1::*signal)(int) = &MyClass1::mySignal;
+    void(MyClass2::*slot)(int) = &MyClass2::mySlot;
+    QObject::connect(obj1, signal, obj2, slot);
+
+
+
 =====================================================================
 
 http://doc.qt.io/archives/qt-4.8/quuid.html
