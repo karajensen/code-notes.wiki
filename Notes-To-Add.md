@@ -6,8 +6,6 @@ https://stackoverflow.com/questions/2067988/recursive-lambda-functions-in-c11
 https://msdn.microsoft.com/en-us/magazine/mt763237.aspx
 https://stackoverflow.com/questions/43526647/decltype-of-function-parameter
 
-https://woboq.com/blog/how-qt-signals-slots-work.html
-https://woboq.com/blog/how-qt-signals-slots-work-part2-qt5.html
 https://doc.qt.io/qt-5/threads-qobject.html#signals-and-slots-across-threads
 http://doc.qt.io/qt-5/thread-basics.html
 http://doc.qt.io/qt-5/threads-qobject.html
@@ -23,22 +21,6 @@ struct argType<R(A1, A2)>
 	using type = A2;
 };
 std::argType<decltype(myFn)>::type  obj;
-
-https://stackoverflow.com/questions/45652525/qml-filling-menu-with-model-items
-https://stackoverflow.com/questions/9264750/qt-signals-and-slots-object-disconnect
-http://doc.qt.io/qt-5/signalsandslots.html#signals-and-slots-with-default-arguments
-https://stackoverflow.com/questions/32124715/is-it-possible-to-disconnect-all-of-a-qobjects-connections-without-deleting-it (Metaobject::Connection requires disconnect)
-https://stackoverflow.com/questions/1246933/order-of-slots-called-on-qobject
-http://doc.qt.io/qt-5/qtglobal.html#qOverload
-
-QT_FORWARD_DECLARE_CLASS(QQuickItem)
-
-    // Cannot use qOverload for Windows: https://bugreports.qt.io/browse/QTBUG-61667
-    void(MyClass1::*signal)(int) = &MyClass1::mySignal;
-    void(MyClass2::*slot)(int) = &MyClass2::mySlot;
-    QObject::connect(obj1, signal, obj2, slot);
-
-
 
 =====================================================================
 
