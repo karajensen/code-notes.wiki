@@ -36,7 +36,6 @@ http://doc.qt.io/qt-5/qwidget.html
 http://doc.qt.io/qt-5/qiodevice.html
 http://doc.qt.io/qt-5/qdatastream.html
 http://doc.qt.io/qt-5/qtextstream.html
-http://doc.qt.io/qt-5/qtimer.html
 http://doc.qt.io/qt-5/qdir.html
 http://doc.qt.io/qt-5/qfile.html
 http://doc.qt.io/qt-5/qurl.html
