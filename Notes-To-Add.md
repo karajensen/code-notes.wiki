@@ -6,6 +6,7 @@ http://doc.qt.io/qt-5/thread-basics.html
 http://doc.qt.io/qt-5/threads-qobject.html
 http://doc.qt.io/qt-5/threads-reentrancy.html
 https://doc.qt.io/qt-5/threads-technologies.html
+http://doc.qt.io/qt-5/qwaitcondition.html
 
 http://doc.qt.io/archives/qt-4.8/quuid.html
 http://doc.qt.io/qt-5/qhelpindexmodel.html
