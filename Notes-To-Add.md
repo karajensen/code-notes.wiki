@@ -1,37 +1,13 @@
 ```
-
-
 https://forum.qt.io/topic/48835/solved-setcontextproperty-not-updated-dynamically/6
 https://stackoverflow.com/questions/46285665/combine-debug-with-release-for-c-lib-in-visual-studio
-http://mayaposch.wordpress.com/2011/11/01/how-to-really-truly-use-qthreads-the-full-explanation/
 https://en.cppreference.com/w/cpp/chrono/duration
 https://forum.qt.io/topic/38297/a-semi-transparent-rectangle-that-also-blurs/7
 https://stackoverflow.com/questions/6090740/image-rounded-corners-in-qml
-https://stackoverflow.com/questions/18326037/draw-a-dashed-and-dotted-bezier-curve-in-qml
-https://doc.qt.io/archives/qt-5.10/qml-qtquick-shapes-shape.html
 http://doc.qt.io/qt-5/qml-qtgraphicaleffects-opacitymask.html
 https://stackoverflow.com/questions/40354302/qt-5-7-qml-quick-semi-transparent-rectangle-with-rounded-corners-on-one-side
-https://stackoverflow.com/questions/19144020/cmake-ifsomething-or-something-else
-https://cmake.org/cmake/help/v3.0/command/add_definitions.html
-https://cmake.org/pipermail/cmake/2007-June/014611.html
 
-entryList returns only directory names
-
-QFileInfo fileinfo(path)
-fileinfo.exists()
-fileinfo.isWritable()
-
-QDir dir(path)
-dir.mkdir(path)
-
-Visualizing qstring:
-(char*)str.d + str.d->offset,su
-
-
-
-
-
-
+http://mayaposch.wordpress.com/2011/11/01/how-to-really-truly-use-qthreads-the-full-explanation/
 https://woboq.com/blog/how-qt-signals-slots-work-part3-queuedconnection.html
 https://doc.qt.io/qt-5/threads-qobject.html#signals-and-slots-across-threads
 http://doc.qt.io/qt-5/thread-basics.html
@@ -52,7 +28,6 @@ http://doc.qt.io/qt-5/qwidget.html
 http://doc.qt.io/qt-5/qiodevice.html
 http://doc.qt.io/qt-5/qdatastream.html
 http://doc.qt.io/qt-5/qtextstream.html
-http://doc.qt.io/qt-5/qdir.html
 http://doc.qt.io/qt-5/qfile.html
 http://doc.qt.io/qt-5/qurl.html
 http://doc.qt.io/qt-5/qregexp.html
