@@ -15,15 +15,6 @@ https://stackoverflow.com/questions/19144020/cmake-ifsomething-or-something-else
 https://cmake.org/cmake/help/v3.0/command/add_definitions.html
 https://cmake.org/pipermail/cmake/2007-June/014611.html
 
-
-        ScrollView 
-        {
-            clip: true // defaults off
-            ScrollBar.horizontal.policy: ScrollBar.AlwaysOff
-            ScrollBar.vertical.policy: ScrollBar.AlwaysOn
-}
-
-
 entryList returns only directory names
 
 QFileInfo fileinfo(path)
@@ -93,7 +84,6 @@ https://doc.qt.io/archives/qt-5.10/qml-qtquick-controls2-stackview.html
 https://doc.qt.io/archives/qt-5.10/qml-qtquick-controls2-spinbox.html
 https://doc.qt.io/archives/qt-5.10/qml-qtquick-controls2-slider.html
 http://doc.qt.io/qt-5/qml-qtquick-pathview.html
-https://doc.qt.io/archives/qt-5.10/qml-qtquick-controls2-scrollview.html
 https://doc.qt.io/archives/qt-5.10/qml-qtquick-controls2-scrollindicator.html
 https://doc.qt.io/archives/qt-5.10/qml-qtquick-controls2-roundbutton.html
 https://doc.qt.io/archives/qt-5.10/qml-qtquick-controls2-rangeslider.html
