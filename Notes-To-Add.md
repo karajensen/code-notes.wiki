@@ -104,7 +104,6 @@ https://doc.qt.io/archives/qt-5.10/qml-qtquick-window-window.html
 https://doc.qt.io/archives/qt-5.10/qml-qtquick-controls2-dialog.html
 http://doc.qt.io/qt-5/qml-qtquick-keynavigation.html
 https://doc.qt.io/archives/qt-5.10/qml-qtquick-controls2-popup.html
-https://doc.qt.io/archives/qt-5.10/qml-qtquick-controls2-scrollbar.html
 http://doc.qt.io/qt-5/qml-qtquick-flickable.html
 https://doc.qt.io/archives/qt-5.10/qml-qtqml-models-itemselectionmodel.html
 http://doc.qt.io/qt-5/qitemselectionmodel.html
