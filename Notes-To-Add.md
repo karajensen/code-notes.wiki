@@ -1,7 +1,4 @@
 ```
-https://forum.qt.io/topic/48835/solved-setcontextproperty-not-updated-dynamically/6
-https://stackoverflow.com/questions/46285665/combine-debug-with-release-for-c-lib-in-visual-studio
-https://en.cppreference.com/w/cpp/chrono/duration
 https://forum.qt.io/topic/38297/a-semi-transparent-rectangle-that-also-blurs/7
 https://stackoverflow.com/questions/6090740/image-rounded-corners-in-qml
 http://doc.qt.io/qt-5/qml-qtgraphicaleffects-opacitymask.html
