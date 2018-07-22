@@ -1,9 +1,4 @@
 ```
-https://forum.qt.io/topic/38297/a-semi-transparent-rectangle-that-also-blurs/7
-https://stackoverflow.com/questions/6090740/image-rounded-corners-in-qml
-http://doc.qt.io/qt-5/qml-qtgraphicaleffects-opacitymask.html
-https://stackoverflow.com/questions/40354302/qt-5-7-qml-quick-semi-transparent-rectangle-with-rounded-corners-on-one-side
-
 http://mayaposch.wordpress.com/2011/11/01/how-to-really-truly-use-qthreads-the-full-explanation/
 https://woboq.com/blog/how-qt-signals-slots-work-part3-queuedconnection.html
 https://doc.qt.io/qt-5/threads-qobject.html#signals-and-slots-across-threads
