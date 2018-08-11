@@ -1,4 +1,16 @@
 ```
+http://doc.qt.io/qt-5/qml-qtpositioning-qtpositioning.html
+http://doc.qt.io/qt-5/qgeocoordinate.html
+http://doc.qt.io/qt-5/qml-qtlocation-mappolygon.html
+http://doc.qt.io/qt-5/qml-qtlocation-maprectangle.html
+http://doc.qt.io/qt-5/qml-qtlocation-mapcircle.html
+https://doc.qt.io/qt-5/qml-qtlocation-mapitemgroup.html
+http://doc.qt.io/qt-5/qml-qtlocation-map.html
+http://doc.qt.io/qt-5/qml-qtlocation-mapquickitem.html
+
+https://doc.qt.io/qt-5.11/qml-qtquick-shapes-shape.html
+https://doc.qt.io/qt-5.11/qml-qtquick-shapes-shapepath.html
+
 http://mayaposch.wordpress.com/2011/11/01/how-to-really-truly-use-qthreads-the-full-explanation/
 https://woboq.com/blog/how-qt-signals-slots-work-part3-queuedconnection.html
 https://doc.qt.io/qt-5/threads-qobject.html#signals-and-slots-across-threads
