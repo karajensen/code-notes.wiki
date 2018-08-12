@@ -10,7 +10,6 @@ http://doc.qt.io/qt-5/qwaitcondition.html
 
 http://doc.qt.io/qt-5/quuid.html
 http://doc.qt.io/qt-5/qhelpindexmodel.html
-http://doc.qt.io/qt-5/qml-qtquick-parentchange.html
 http://doc.qt.io/qt-5/qlocale.html
 http://doc.qt.io/qt-5/qml-qtquick-transition.html
 http://doc.qt.io/qt-5/qml-qtquick-gradient.html
