@@ -1,4 +1,52 @@
 ```
+
+
+ https://www.cprogramming.com/tutorial/printf-format-strings.html
+For integers, on the other hand, the precision it controls the minimum number of digits printed:
+printf( "%.3d", 10 );
+
+
+Will print the number 10 with three digits:
+010
+
+QThread::sleep(3); //seconds
+
+https://en.cppreference.com/w/cpp/types/decay
+https://doc.qt.io/qt-5.9/qtquickcontrols2-customize.html#customizing-combobox
+http://doc.qt.io/archives/qt-4.8/qwaitcondition.html
+http://doc.qt.io/qt-5/qtqml-cppintegration-data.html#qvariantlist-and-qvariantmap-to-javascript-array-and-object
+
+
+ComboBox:
+text: control.textRole ? (Array.isArray(control.model) ? modelData[control.textRole] : model[control.textRole]) : modelData
+
+// Text that wraps horizontally but scrolls vertically
++            Item
++            {
++                id: scrollArea
++                Layout.fillHeight: true
++                Layout.fillWidth: true
++
++                ScrollView
++                {
++                    anchors.fill: parent
+                      clip: true
++                    ScrollBar.horizontal.policy: ScrollBar.AlwaysOff
+                       ScrollBar.vertical.policy: ScrollBar.AsNeeded
+                       contentWidth: scrollArea.width // Use this if still scrolling on mobile
++
++                    Text
++                    {
++                        Layout.margins: 5
++                        wrapMode: Text.WrapAtWordBoundaryOrAnywhere
++                        width: scrollArea.width
++                    }
++                }
++            }
+
+
+
+
 http://mayaposch.wordpress.com/2011/11/01/how-to-really-truly-use-qthreads-the-full-explanation/
 https://woboq.com/blog/how-qt-signals-slots-work-part3-queuedconnection.html
 https://doc.qt.io/qt-5/threads-qobject.html#signals-and-slots-across-threads
