@@ -1,7 +1,4 @@
 ```
-
-- OffscreenWindow/Renderer
-- DraggableItem
 - QmlMisc + Add qml/c++ singletons to example project
 
 https://en.cppreference.com/w/cpp/types/decay
