@@ -1,10 +1,6 @@
 ```
-- QmlMisc + Add qml/c++ singletons to example project
-
 https://en.cppreference.com/w/cpp/types/decay
 http://doc.qt.io/qt-5/qscreen.html
-http://doc.qt.io/qt-5/qtquick-tutorials-dynamicview-dynamicview3-example.html
-http://doc.qt.io/qt-5/qml-qtqml-models-delegatemodel.html
 https://doc.qt.io/qt-5.9/qtquickcontrols2-customize.html#customizing-combobox
 
 dynamicPropertyNames for QObject not sent to QML
