@@ -5,7 +5,6 @@
 - QmlMisc + Add qml/c++ singletons to example project
 
 https://en.cppreference.com/w/cpp/types/decay
-http://doc.qt.io/qt-5/qtqml-cppintegration-data.html#qvariantlist-and-qvariantmap-to-javascript-array-and-object
 http://doc.qt.io/qt-5/qscreen.html
 http://doc.qt.io/qt-5/qtquick-tutorials-dynamicview-dynamicview3-example.html
 http://doc.qt.io/qt-5/qml-qtqml-models-delegatemodel.html
