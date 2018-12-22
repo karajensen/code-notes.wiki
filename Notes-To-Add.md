@@ -14,6 +14,11 @@ printf( "%.3d", 10 );
 Will print the number 10 with three digits:
 010
 
+If only a single item is used within a ScrollView, the content size is automatically calculated based on the implicit size of its contained item. However, if more than one item is used (or an implicit size is not provided), the contentWidth and contentHeight properties must be set to the combined size of its contained items.
+If the content size is less than or equal to the size of the ScrollView, it will not be flickable.
+
+-----------------------------------------------------------
+
 https://doc.qt.io/qt-5.11/qtconcurrent.html#run
 http://mayaposch.wordpress.com/2011/11/01/how-to-really-truly-use-qthreads-the-full-explanation/
 https://woboq.com/blog/how-qt-signals-slots-work-part3-queuedconnection.html
