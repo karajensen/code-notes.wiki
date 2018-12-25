@@ -1,21 +1,12 @@
 ```
 https://en.cppreference.com/w/cpp/types/decay
-http://doc.qt.io/qt-5/qscreen.html
 https://doc.qt.io/qt-5.9/qtquickcontrols2-customize.html#customizing-combobox
-
-dynamicPropertyNames for QObject not sent to QML
-http://doc.qt.io/qt-5/qqmlpropertymap.html
-https://machinekoder.com/creating-qml-properties-dynamically-runtime-c/
-https://stackoverflow.com/questions/20293838/qml-list-all-object-members-properties-in-console
 
 https://www.cprogramming.com/tutorial/printf-format-strings.html
 For integers, on the other hand, the precision it controls the minimum number of digits printed:
 printf( "%.3d", 10 );
 Will print the number 10 with three digits:
 010
-
-If only a single item is used within a ScrollView, the content size is automatically calculated based on the implicit size of its contained item. However, if more than one item is used (or an implicit size is not provided), the contentWidth and contentHeight properties must be set to the combined size of its contained items.
-If the content size is less than or equal to the size of the ScrollView, it will not be flickable.
 
 -----------------------------------------------------------
 
@@ -29,6 +20,7 @@ http://doc.qt.io/qt-5/threads-reentrancy.html
 https://doc.qt.io/qt-5/threads-technologies.html
 http://doc.qt.io/qt-5/qwaitcondition.html
 
+http://doc.qt.io/qt-5/qscreen.html
 http://doc.qt.io/qt-5/quuid.html
 http://doc.qt.io/qt-5/qhelpindexmodel.html
 http://doc.qt.io/qt-5/qlocale.html
