@@ -1,15 +1,4 @@
 ```
-https://en.cppreference.com/w/cpp/types/decay
-https://doc.qt.io/qt-5.9/qtquickcontrols2-customize.html#customizing-combobox
-
-https://www.cprogramming.com/tutorial/printf-format-strings.html
-For integers, on the other hand, the precision it controls the minimum number of digits printed:
-printf( "%.3d", 10 );
-Will print the number 10 with three digits:
-010
-
------------------------------------------------------------
-
 https://doc.qt.io/qt-5.11/qtconcurrent.html#run
 http://mayaposch.wordpress.com/2011/11/01/how-to-really-truly-use-qthreads-the-full-explanation/
 https://woboq.com/blog/how-qt-signals-slots-work-part3-queuedconnection.html
