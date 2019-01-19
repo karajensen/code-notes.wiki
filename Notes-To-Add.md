@@ -1,14 +1,5 @@
 ```
 
-https://stackoverflow.com/questions/34461378/how-we-can-do-enumeration-declaration-in-only-qml-not-javascript
-
-class MyModel: public QObject
-{
-    Q_OBJECT
-public:
-    using QObject::QObject; // Use default constructore
-};
-
 http://doc.qt.io/qt-5/qtwidgets-itemviews-customsortfiltermodel-example.html
 
 Repeater model: if AbstractItemModel, does not use modelData, just use role_name
