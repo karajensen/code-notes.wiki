@@ -1,4 +1,29 @@
 ```
+
+https://stackoverflow.com/questions/34461378/how-we-can-do-enumeration-declaration-in-only-qml-not-javascript
+
+class MyModel: public QObject
+{
+    Q_OBJECT
+public:
+    using QObject::QObject; // Use default constructore
+};
+
+http://doc.qt.io/qt-5/qtwidgets-itemviews-customsortfiltermodel-example.html
+
+Repeater model: if AbstractItemModel, does not use modelData, just use role_name
+If QVector etc. use modelData
+Repeater {
+   model: myModel
+   Text { text: "Data: " + modelData.role_name }
+}
+
+http://doc.qt.io/qt-5/qsgsimplematerialshader.html
+
+ScrollView will take a views (eg. ListView) Flickable and move it if the only direct child of it
+If not, then methods like positionViewAtIndex will not work
+
+
 https://doc.qt.io/qt-5.11/qtconcurrent.html#run
 http://mayaposch.wordpress.com/2011/11/01/how-to-really-truly-use-qthreads-the-full-explanation/
 https://woboq.com/blog/how-qt-signals-slots-work-part3-queuedconnection.html
