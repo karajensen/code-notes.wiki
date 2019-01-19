@@ -1,18 +1,7 @@
 ```
 
 http://doc.qt.io/qt-5/qtwidgets-itemviews-customsortfiltermodel-example.html
-
-Repeater model: if AbstractItemModel, does not use modelData, just use role_name
-If QVector etc. use modelData
-Repeater {
-   model: myModel
-   Text { text: "Data: " + modelData.role_name }
-}
-
 http://doc.qt.io/qt-5/qsgsimplematerialshader.html
-
-ScrollView will take a views (eg. ListView) Flickable and move it if the only direct child of it
-If not, then methods like positionViewAtIndex will not work
 
 
 https://doc.qt.io/qt-5.11/qtconcurrent.html#run
