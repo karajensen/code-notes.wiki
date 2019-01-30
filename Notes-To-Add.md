@@ -1,4 +1,5 @@
 ```
+https://forum.qt.io/topic/91180/delete-vs-deletelater/2
 
 http://doc.qt.io/qt-5/qtwidgets-itemviews-customsortfiltermodel-example.html
 http://doc.qt.io/qt-5/qsgsimplematerialshader.html
