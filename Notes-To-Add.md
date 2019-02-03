@@ -1,4 +1,7 @@
 ```
+https://doc.qt.io/qt-5/qml-qtcharts-chartview.html
+http://doc.qt.io/qt-5/qtableview.html
+
 http://doc.qt.io/qt-5/qtwidgets-itemviews-customsortfiltermodel-example.html
 http://doc.qt.io/qt-5/qsgsimplematerialshader.html
 http://mayaposch.wordpress.com/2011/11/01/how-to-really-truly-use-qthreads-the-full-explanation/
