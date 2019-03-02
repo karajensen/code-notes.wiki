@@ -1,4 +1,11 @@
 ```
+https://stackoverflow.com/questions/2795023/c-template-typedef
+template <typename T1, typename T2>
++    using unordered_enum_map = std::unordered_map<T1, T2, pix4Dfields::EnumClassHash>;
+
+https://stackoverflow.com/questions/10720122/is-there-a-standard-way-of-moving-a-range-into-a-vector
+
+
 https://doc.qt.io/qt-5/qml-qtcharts-chartview.html
 http://doc.qt.io/qt-5/qtableview.html
 http://doc.qt.io/qt-5/qml-qtquick-propertyanimation.html
