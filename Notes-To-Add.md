@@ -1,4 +1,6 @@
 ```
+https://www.talent.io/users/sign_up
+Tools, Platforms, Languages
 
 https://en.cppreference.com/w/cpp/atomic/atomic
 https://stackoverflow.com/questions/1041620/whats-the-most-efficient-way-to-erase-duplicates-and-sort-a-vector
