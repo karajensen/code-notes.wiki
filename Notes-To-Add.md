@@ -1,19 +1,4 @@
 ```
-https://en.cppreference.com/w/cpp/atomic/atomic
-https://stackoverflow.com/questions/1041620/whats-the-most-efficient-way-to-erase-duplicates-and-sort-a-vector
-http://www.cplusplus.com/reference/vector/vector/assign/
-
-    std::vector<std::string> vec(10);
-    std::generate(vec.begin(), vec.end(), [i = 0]() mutable { return createObject(i++); });
-
-    qmlRegisterUncreatableMetaObject(
-        MyNamespace::staticMetaObject, myModule, 1, 0, "MyEnum", This is an enum");
-
-http://doc.qt.io/qt-5/qtwidgets-itemviews-customsortfiltermodel-example.html
-
-If a View with Flickable isn't the direct child of a ScrollView, set 'interaction' to false
-
-
 https://doc.qt.io/qt-5/qml-qtcharts-chartview.html
 http://doc.qt.io/qt-5/qtableview.html
 http://doc.qt.io/qt-5/qml-qtquick-propertyanimation.html
