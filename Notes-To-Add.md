@@ -40,7 +40,6 @@ http://doc.qt.io/qt-5/qml-qtquick-keynavigation.html
 https://doc.qt.io/archives/qt-5.10/qml-qtquick-controls2-popup.html
 http://doc.qt.io/qt-5/qml-qtquick-flickable.html
 https://doc.qt.io/archives/qt-5.10/qml-qtqml-models-itemselectionmodel.html
-http://doc.qt.io/qt-5/qitemselectionmodel.html
 http://doc.qt.io/qt-5/qqmlengine.html
 http://doc.qt.io/qt-5/qquickview.html
 http://doc.qt.io/qt-5/qquickwindow.html
