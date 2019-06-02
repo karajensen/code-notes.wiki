@@ -1,7 +1,6 @@
 ```
 Javascript:
 Function expressions aren't hoisted, which allows them to retain a copy of the local variables from the scope where they were defined.
-https://doc.qt.io/qt-5/qtqml-javascript-hostenvironment.html#javascript-environment-restrictions
 
 https://doc.qt.io/Qt-5/qobject.html#destroyed
 https://doc.qt.io/qt-5/i18n-source-translation.html#handling-plurals
