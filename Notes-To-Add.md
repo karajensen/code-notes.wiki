@@ -3,10 +3,8 @@ http://doc.qt.io/qt-5/qlocale.html
 - Know that resource files can be localized  
 - Know the basics about Qt support of translation of strings into other languages 
 
-http://doc.qt.io/qt-5/qurl.html
 http://doc.qt.io/qt-5/qsgsimplematerialshader.html
 http://doc.qt.io/qt-5/qsettings.html
-https://doc.qt.io/qt-5/qsignalmapper.html
 https://doc.qt.io/qt-5/qpdfwriter.html
 
 http://doc.qt.io/qt-5/qregexp.html
