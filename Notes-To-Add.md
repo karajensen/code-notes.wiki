@@ -6,13 +6,19 @@ http://doc.qt.io/qt-5/qlocale.html
 http://doc.qt.io/qt-5/qsgsimplematerialshader.html
 http://doc.qt.io/qt-5/qsettings.html
 https://doc.qt.io/qt-5/qpdfwriter.html
+http://doc.qt.io/qt-5/qiodevice.html
+http://doc.qt.io/qt-5/qfile.html
+http://doc.qt.io/qt-5/qdatastream.html
+
+https://doc.qt.io/qt-5/qwidget.html
+https://doc.qt.io/qt-5/qopenglwidget.html
+https://doc.qt.io/qt-5/qquickwindow.html
+https://doc.qt.io/qt-5/qquickview.html
+https://doc.qt.io/qt-5/qquickwidget.html
 https://doc.qt.io/qt-5/qqmlengine.html
 https://doc.qt.io/qt-5/qqmlcomponent.html
 https://doc.qt.io/qt-5/qqmlcontext.html
 https://doc.qt.io/qt-5/qquickpainteditem.html
-http://doc.qt.io/qt-5/qiodevice.html
-http://doc.qt.io/qt-5/qfile.html
-http://doc.qt.io/qt-5/qdatastream.html
 
 http://doc.qt.io/qt-5/qregexp.html
 http://doc.qt.io/qt-5/qregularexpression.html
