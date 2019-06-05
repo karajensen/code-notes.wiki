@@ -6,6 +6,10 @@ http://doc.qt.io/qt-5/qlocale.html
 http://doc.qt.io/qt-5/qsgsimplematerialshader.html
 http://doc.qt.io/qt-5/qsettings.html
 https://doc.qt.io/qt-5/qpdfwriter.html
+https://doc.qt.io/qt-5/qqmlengine.html
+https://doc.qt.io/qt-5/qqmlcomponent.html
+https://doc.qt.io/qt-5/qqmlcontext.html
+https://doc.qt.io/qt-5/qquickpainteditem.html
 
 http://doc.qt.io/qt-5/qregexp.html
 http://doc.qt.io/qt-5/qregularexpression.html
