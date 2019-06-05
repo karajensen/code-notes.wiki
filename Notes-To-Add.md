@@ -15,17 +15,6 @@ http://doc.qt.io/qt-5/qiodevice.html
 http://doc.qt.io/qt-5/qfile.html
 http://doc.qt.io/qt-5/qdatastream.html
 
-http://doc.qt.io/qt-5/qwindow.html
-http://doc.qt.io/qt-5/qwidget.html
-http://doc.qt.io/qt-5/qopenglwidget.html
-http://doc.qt.io/qt-5/qquickwidget.html
-http://doc.qt.io/qt-5/qqmlengine.html
-http://doc.qt.io/qt-5/qquickview.html
-http://doc.qt.io/qt-5/qquickwindow.html
-http://doc.qt.io/qt-5/qqmlcomponent.html
-http://doc.qt.io/qt-5/qquickpainteditem.html
-https://doc.qt.io/qt-5/qqmlcontext.html
-
 https://doc.qt.io/qt-5/qtconcurrent.html#run
 http://doc.qt.io/qt-5/thread-basics.html
 http://doc.qt.io/qt-5/threads-qobject.html
