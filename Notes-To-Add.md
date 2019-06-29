@@ -1,4 +1,8 @@
 ```
+https://doc.qt.io/qt-5/qqmlcomponent.html
+https://stackoverflow.com/questions/8052460/recursively-iterate-over-all-the-files-in-a-directory-and-its-subdirectories-in
+
+
 http://doc.qt.io/qt-5/qlocale.html
 - Know that resource files can be localized  
 - Know the basics about Qt support of translation of strings into other languages 
@@ -14,7 +18,6 @@ https://doc.qt.io/qt-5/qquickwindow.html
 https://doc.qt.io/qt-5/qquickview.html
 https://doc.qt.io/qt-5/qquickwidget.html
 https://doc.qt.io/qt-5/qqmlengine.html
-https://doc.qt.io/qt-5/qqmlcomponent.html
 https://doc.qt.io/qt-5/qqmlcontext.html
 https://doc.qt.io/qt-5/qquickpainteditem.html
 
