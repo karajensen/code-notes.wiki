@@ -1,5 +1,4 @@
 ```
-https://stackoverflow.com/questions/8052460/recursively-iterate-over-all-the-files-in-a-directory-and-its-subdirectories-in
 https://doc.qt.io/qt-5//qdatetime.html
 https://doc-snapshots.qt.io/qt5-5.12/qtime.html
 https://doc.qt.io/qt-5/qcolor.html#colorNames
