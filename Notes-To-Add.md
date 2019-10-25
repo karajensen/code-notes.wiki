@@ -1,7 +1,6 @@
 ```
 http://doc.qt.io/qt-5/qsettings.html
 https://doc.qt.io/qt-5/qpdfwriter.html
-http://doc.qt.io/qt-5/qiodevice.html
 http://doc.qt.io/qt-5/qfile.html
 http://doc.qt.io/qt-5/qdatastream.html
 https://doc.qt.io/qt-5/qquickwindow.html
